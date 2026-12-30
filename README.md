@@ -1,11 +1,11 @@
 # wred-pydantic
 
 Pydantic v2 input validation, response conversion, and automatic OpenAPI 3.1.1
-documentation with Swagger UI for Wred 0.13–0.15. Python 3.11+.
+documentation with Swagger UI for Wred 0.13–0.16. Python 3.11+.
 No dependency injection or annotation inference.
 
 ```sh
-pip install .
+pip install wred-pydantic
 ```
 
 ```python
@@ -124,7 +124,7 @@ on that worker. The body limit is not a CPU or response-size limit. Model instan
 follow Pydantic's revalidation policy; use `revalidate_instances='always'` if your
 application returns models that may have been mutated after construction.
 
-Run `tox` for the Python 3.11/3.14 compatibility matrix (Wred 0.13/0.14/0.15 and Pydantic
+Run `tox` for the Python 3.11/3.14 compatibility matrix (Wred 0.13/0.14/0.15/0.16 and Pydantic
 2.8.0/latest 2.x). Run `python benchmarks/validation.py` after installing this
 package to compare plain Wred with request and response validation for 1, 100,
 and 10,000 items. It reports in-process ASGI latency, excluding networking and

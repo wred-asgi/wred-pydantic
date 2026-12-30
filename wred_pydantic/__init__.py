@@ -8,7 +8,7 @@ from .openapi import OpenAPI, operation
 
 __all__ = ["OpenAPI", "body", "operation", "path", "query", "response"]
 
-__version__ = "0.2.1"
+__version__ = "0.2.2"
 
 
 class _BodyTooLarge(Exception):
